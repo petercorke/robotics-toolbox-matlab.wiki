@@ -6,3 +6,5 @@
 * http://code.google.com/p/matlab-toolboxes-robotics-vision/source/list[SVN change history
 
 [![Project Stats](https://www.openhub.net/p/617027/widgets/project_thin_badge.gif)](https://www.openhub.net/p/617027)
+
+<script type="text/javascript" src="http://www.openhub.net/p/617027/widgets/project_factoids_stats.js"></script>
