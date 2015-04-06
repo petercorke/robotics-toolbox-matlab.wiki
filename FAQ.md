@@ -1,8 +1,6 @@
-# FAQ page.
-
 # Frequently asked questions
 
-<wiki:toc />
+[[_TOC_]]
 
 ## I can't unpack the zip file
 
