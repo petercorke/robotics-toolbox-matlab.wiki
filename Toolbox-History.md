@@ -22,6 +22,7 @@ This is the first update to the toolbox since 2002. The main features of release
 * tested with Matlab 2008b
 * some functions have been retired
 * adopt the new MATLAB classdef object syntax
+
 ### release 7 (April 2002)
 MEX files, Simulink models and modified Denavit-Hartenberg support. This was released to support the third edition of John Craig's textbook where the exercises made use of RTB.
 
