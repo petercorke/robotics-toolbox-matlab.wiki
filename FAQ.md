@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-[[_TOC_]]
+[TOC]
 
 ## I can't unpack the zip file
 
