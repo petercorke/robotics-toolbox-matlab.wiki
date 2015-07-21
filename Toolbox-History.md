@@ -1,5 +1,5 @@
 # About the Toolboxes
-The toolboxes are based on Matlab code developed by Peter Corke for his PhD research over the period 1990 to 1994.
+The toolboxes are based on MATLAB code developed by Peter Corke for his PhD research over the period 1990 to 1994.
 
 ## Robotics Toolbox for MATLAB (RTB)
 ### release 9 (September 2011)
