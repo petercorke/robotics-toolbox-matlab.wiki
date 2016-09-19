@@ -19,3 +19,4 @@
   - do images become objects instead of being matrices, lots of advantages to this
   - MVTB layered on OpenCV, gets the power of GPU to MATLAB users
   - connecting toolboxes to the world, ROS integration etc.
+  - new classes to encapsulate homogeneous transformations: SO2, SE2, SO3, SE3, lots of changes flow from this...
