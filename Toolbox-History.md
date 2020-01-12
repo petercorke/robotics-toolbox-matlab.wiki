@@ -2,6 +2,15 @@
 The toolboxes are based on MATLAB code developed by Peter Corke for his PhD research over the period 1990 to 1994.
 
 ## Robotics Toolbox for MATLAB (RTB)
+
+
+### release 10 (June 2017)
+* Refactored all spatial maths functionality into new Spatial Math Toolbox (April 2019)
+* Introduced classes to represent positions, orientations and poses, eg. SO2, SE2, SO3, SE3
+* Introduced support for matrix exponentials and Twists
+* Introduced separate UnitQuaternion class
+* Breaking changes for mobile vehicle classes and maps
+
 ### release 9 (September 2011)
 Significant expansion to support the Robotics, Vision & Control book. Major additions include:
 
