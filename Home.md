@@ -11,7 +11,9 @@ It's best described by:
 
 ## Versions
 
-* The toolbox is currently at release 9.x and this corresponds with the first edition of the book.  This is the master branch.
-* Currently (2016) I'm working on release 10 which will correspond to the second edition of the book, hopefully published in late 2016.  This is the rtb10 branch.
+* Toolbox releases 9.x correspond with the first edition of the book
+* Toolbox releases 10.x correspond with the second edition of the book.
+
+The Toolbox from 10.4 onwards is built on the [Spatial Math Toolbox](https://github.com/petercorke/spatial-math).
 
 [![Project Stats](https://www.openhub.net/p/617027/widgets/project_thin_badge.gif)](https://www.openhub.net/p/617027)
